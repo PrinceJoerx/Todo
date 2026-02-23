@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #1b1b1b;
+  flex-direction: column;
+}
+.list {
+margin: 2px;
+  list-style: none;
+  position: relative;
+  max-width: 100%;
+  padding: 1rem;
+  place-items: center;
+  background-color: gold;
+  max-height: fit-content;
+  overflow-wrap: break-word;
+}
+.del {
+  position: absolute;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+}
+.input{
+    padding: 2rem;
+    background-color: #e0dadac9;
+    max-width: 100%;
+    max-height: 100%;
+    min-width: 20rem;
+    min-height: 20rem;
+    margin-top: 5rem;
+}
+ul{
+    border: 1px solid #1b1b1b;
+}
+.added{
+    transform: translateY(40px) translateX(-90px);
+    background-color: greenyellow;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 10px;
+    transition: 1s ease-in;
+}
+.removed{
+     transform: translateY(40px) translateX(70px);
+     background-color: red;
+     color: white;
+     padding: 0.5rem;
+     border-radius: 10px;
+     transition: 1s ease-in-out;
+     animation: yh ease-in-out;
+}
+.todo h3 {
+    /* text-align: center; */
+    font-size: 18px;
+    font-family: sans-serif;
+    color: white;
+}
+input{
+    border: none;
+}
+.tod {
+    max-width: 250px;
+    max-height: fit-content;
+  min-width: 160px;
+  border-radius: 10px;
+  min-height: 30px;
+  margin-right: 1rem;
+}
+.tod:active{
+    color: white;
+}
+.sbt{
+    background-color: gold;
+    color: black;
+    padding: 5px;
+    border-radius: 10px;
+}
+.sbt:active{
+    background-color: rgb(255, 72, 0);
+}
+.sbt:hover{
+    background-color: rgba(255, 217, 0, 0.685);
+    border-radius: 20px;
+}
+input{
+    outline: none;
+}
+.inpu{
+
+    display: flex;
+    justify-content: space-between;
+}
+ul:empty{
+    display: none;
+}
+
+.done{
+margin: 2px;
+  list-style: none;
+  position: relative;
+  max-width: 100%;
+  padding: 1rem;
+  place-items: center;
+  background-color: gold;
+  max-height: fit-content;
+  overflow-wrap: break-word;
+background-color:gray ;
+    color: mintcream;
+    text-decoration: line-through mintcream wavy;
+}
+@keyframes yh {
+    100% {
+       transform: rotate(5deg);
+    }
+}
+.re{
+    border: 1px solid crimson;
+    margin-top: 5px;
+}
